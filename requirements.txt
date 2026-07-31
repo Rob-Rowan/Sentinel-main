@@ -1,0 +1,4 @@
+requests
+python-dotenv
+dash
+dash-mantine-components
